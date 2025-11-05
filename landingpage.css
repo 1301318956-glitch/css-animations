@@ -12,21 +12,28 @@ body {
     background-size: cover;
     height: 100vh;
     /* Add flex properties to align left and center vertically */
+    display: flex;
+    flex-direction: column;
+    justify-content
 }
 
 h1 {
     font-size: 140px;
     color: white;
+    transform: translateX(-100%);
 }
 
 #heading1 {
     /* Add slide-in animation */
-    
+    animation: slide-right 2s;
+    animation-delay: 2s;
+    animation-fill-mode: forwards;
 }
 
 #heading2 {
     /* Add slide-in animation after delay */
-    
+    animation: slide-right 1s;
+    animation-delay: 2s;
 }
 
 #heading3 {
@@ -37,9 +44,14 @@ h1 {
 .nav {
     height: 60vh;
     /* Position on the right */
-
+    position: absolute;
+    right: 0px;
+    top: 20%;
+    
     /* Use flex properties to space out links */
-
+    position: absolute;
+    right: 20px;
+    top: 20px;
     /* Add fade-in animation after delay */
     
 }
@@ -54,4 +66,12 @@ h1 {
 
 .nav a:hover {
     /* Add nav link hover effect */
+}
+@keyframes slide-right {
+    0% {
+        transform: translateY(-100%);
+    }
+    100% {
+        transform: translateX{0%};
+    }
 }
